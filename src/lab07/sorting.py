@@ -58,7 +58,7 @@ def _merge(left: list[int], right: list[int]) -> list[int]:
 
 
 def merge_sort(nums: list[int]) -> list[int]:
-    """(★) Итеративная сортировка слиянием снизу вверх (без рекурсии).
+    """Итеративная сортировка слиянием снизу вверх (без рекурсии).
     Исходный список не меняется."""
     arr = list(nums)
     n = len(arr)
